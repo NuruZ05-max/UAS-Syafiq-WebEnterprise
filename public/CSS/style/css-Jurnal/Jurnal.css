@@ -1,0 +1,97 @@
+<style>
+    .jurnal-tabs {
+        border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .jurnal-tabs .nav-link {
+        color: #8b92b8;
+        border: none;
+        padding: 1rem 2rem;
+        font-weight: 600;
+        background: transparent;
+    }
+    
+    .jurnal-tabs .nav-link.active {
+        color: #fff;
+        background: transparent;
+        border-bottom: 3px solid #5b6fd8;
+    }
+    
+    .jurnal-tabs .nav-link:hover {
+        color: #fff;
+        border: none;
+    }
+    
+    .jurnal-card {
+        background: rgba(45, 53, 97, 0.4);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+    }
+    
+    .jurnal-title {
+        color: #fff;
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+    
+    .periode-label {
+        color: #8b92b8;
+        font-size: 0.9rem;
+    }
+    
+    .user-jurnal-card {
+        background: rgba(45, 53, 97, 0.4);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        transition: all 0.3s ease;
+    }
+    
+    .user-jurnal-card:hover {
+        background: rgba(45, 53, 97, 0.6);
+        border-color: rgba(255, 255, 255, 0.2);
+    }
+    
+    .user-avatar-jurnal {
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+        color: #8b92b8;
+    }
+    
+    .jurnal-user-name {
+        color: #fff;
+        font-weight: 600;
+        font-size: 0.95rem;
+    }
+    
+    .jurnal-info {
+        color: #8b92b8;
+        font-size: 0.8rem;
+    }
+    
+    .status-indicator {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+    }
+    
+    .status-excellent {
+        background-color: #4caf50;
+    }
+    
+    .status-good {
+        background-color: #2196f3;
+    }
+    
+    .status-average {
+        background-color: #ff9800;
+    }
+    
+    .chart-container-jurnal {
+        height: 350px;
+        position: relative;
+    }
+</style>

@@ -1,0 +1,121 @@
+<style>
+    .stats-card-user {
+        background: rgba(45, 53, 97, 0.6);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 15px;
+        min-height: 140px;
+    }
+    
+    .user-stat-icon {
+        font-size: 2.5rem;
+        color: #5b6fd8;
+    }
+    
+    .stats-value-large {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #fff;
+        margin-bottom: 0;
+    }
+    
+    .stats-label-user {
+        color: #8b92b8;
+        font-size: 0.9rem;
+    }
+    
+    .btn-filter {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: #fff;
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        font-size: 0.875rem;
+    }
+    
+    .btn-filter:hover {
+        background: rgba(255, 255, 255, 0.15);
+        color: #fff;
+    }
+    
+    .user-table {
+        color: #fff;
+    }
+    
+    .user-table thead th {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        color: #8b92b8;
+        font-weight: 600;
+        font-size: 0.875rem;
+        padding: 1rem;
+    }
+    
+    .user-table tbody td {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        padding: 1rem;
+        vertical-align: middle;
+    }
+    
+    .user-avatar-table {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        color: #8b92b8;
+    }
+    
+    .user-name-table {
+        font-weight: 600;
+        color: #fff;
+        font-size: 0.95rem;
+    }
+    
+    .user-email {
+        color: #8b92b8;
+        font-size: 0.875rem;
+    }
+    
+    .sleep-duration {
+        color: #fff;
+        font-size: 0.9rem;
+    }
+    
+    .date-info {
+        color: #fff;
+        font-size: 0.9rem;
+    }
+    
+    .time-info {
+        color: #8b92b8;
+        font-size: 0.8rem;
+    }
+    
+    .status-badge {
+        padding: 0.4rem 0.8rem;
+        border-radius: 6px;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+    
+    .status-active {
+        background-color: rgba(76, 175, 80, 0.2);
+        color: #4caf50;
+    }
+    
+    .status-inactive {
+        background-color: rgba(244, 67, 54, 0.2);
+        color: #f44336;
+    }
+    
+    .btn-action-table {
+        background: transparent;
+        border: none;
+        color: #8b92b8;
+        padding: 0.25rem 0.5rem;
+    }
+    
+    .btn-action-table:hover {
+        color: #fff;
+    }
+</style>
